@@ -1,0 +1,50 @@
+<nav class="navbar">
+  <div class="navbar-inner">
+    <div class="navbar-left">
+      <a class="navbar-brand" routerLink="/">
+        <div class="navbar-logo">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+          >
+            <polyline points="4 17 10 11 4 5" />
+            <line x1="12" y1="19" x2="20" y2="19" />
+          </svg>
+        </div>
+        <span class="navbar-name">Sekanko<span>Hub</span></span>
+      </a>
+      <ul class="navbar-links">
+        <li>
+          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
+            >Główna</a
+          >
+        </li>
+        <li><a routerLink="/apps" routerLinkActive="active">Programy</a></li>
+        <li><a routerLink="/devlog" routerLinkActive="active">Devlog</a></li>
+      </ul>
+    </div>
+
+    <div class="navbar-actions">
+      <button class="lang-btn" (click)="langServie.toggleLanguage()">
+        {{ langServie.language() }}
+        <svg
+          width="12"
+          height="12"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+        >
+          <circle cx="12" cy="12" r="10" />
+          <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" />
+        </svg>
+      </button>
+      <button class="btn-ghost">Zaloguj</button>
+      <button class="btn-primary">Zarejestruj</button>
+    </div>
+  </div>
+</nav>
