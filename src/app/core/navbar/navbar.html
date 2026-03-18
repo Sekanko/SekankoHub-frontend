@@ -19,18 +19,22 @@
       </a>
       <ul class="navbar-links">
         <li>
-          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }"
-            >Główna</a
-          >
+          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">{{
+            'NAV.HOME' | translate
+          }}</a>
         </li>
-        <li><a routerLink="/apps" routerLinkActive="active">Programy</a></li>
-        <li><a routerLink="/devlog" routerLinkActive="active">Devlog</a></li>
+        <li>
+          <a routerLink="/apps" routerLinkActive="active">{{ 'NAV.APPS' | translate }}</a>
+        </li>
+        <li>
+          <a routerLink="/devlog" routerLinkActive="active">{{ 'NAV.DEVLOG' | translate }}</a>
+        </li>
       </ul>
     </div>
 
     <div class="navbar-actions">
-      <button class="lang-btn" (click)="langServie.toggleLanguage()">
-        {{ langServie.language() }}
+      <button class="lang-btn" (click)="toggleLanguage()">
+        {{ currentLanguage() }}
         <svg
           width="12"
           height="12"
@@ -43,8 +47,8 @@
           <path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20" />
         </svg>
       </button>
-      <button class="btn-ghost">Zaloguj</button>
-      <button class="btn-primary">Zarejestruj</button>
+      <button class="btn-ghost">{{ 'NAV.LOGIN' | translate }}</button>
+      <button class="btn-primary">{{ 'NAV.REGISTER' | translate }}</button>
     </div>
   </div>
 </nav>

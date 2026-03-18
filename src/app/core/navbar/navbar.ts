@@ -1,13 +1,20 @@
 import { Component, inject, signal } from '@angular/core';
 import { RouterLink, RouterLinkActive } from '@angular/router';
-import { LanguageService } from '../../services/language-service';
+import { TranslateModule, TranslateService } from '@ngx-translate/core';
 
 @Component({
   selector: 'app-navbar',
-  imports: [RouterLink, RouterLinkActive],
+  imports: [RouterLink, RouterLinkActive, TranslateModule],
   templateUrl: './navbar.html',
   styleUrl: './navbar.scss',
 })
 export class Navbar {
-  langServie = inject(LanguageService);
+  translateService = inject(TranslateService);
+  currentLanguage = signal<'PL' | 'EN'>('PL');
+
+  toggleLanguage() {
+    const next = this.currentLanguage() === 'PL' ? 'EN' : 'PL';
+    this.currentLanguage.set(next);
+    this.translateService.use(next.toLocaleLowerCase());
+  }
 }
