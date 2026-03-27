@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Mono:wght@400;700&display=swap');
+@use 'colors' as *;
 
 .navbar {
   position: fixed;
@@ -7,9 +7,9 @@
   right: 0;
   height: 60px;
   z-index: 100;
-  background: rgba(8, 8, 16, 0.92);
+  background: $bg-overlay;
   backdrop-filter: blur(20px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid $border-default;
 
   a {
     font-size: 16px;
@@ -38,10 +38,8 @@
   text-decoration: none;
   cursor: pointer;
 
-  &:hover {
-    .navbar-logo {
-      box-shadow: 0 0 20px rgba(0, 240, 255, 0.75);
-    }
+  &:hover .navbar-logo {
+    box-shadow: 0 0 20px rgba($color-primary, 0.75);
   }
 }
 
@@ -49,25 +47,24 @@
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background: linear-gradient(135deg, #00f0ff, #7000ff);
+  background: linear-gradient(135deg, $color-primary, $color-secondary);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: Jet;
   font-size: 14px;
   font-weight: 700;
-  color: #000;
-
-  box-shadow: 0 0 15px rgba(0, 240, 255, 0.3);
+  color: $bg-body;
+  box-shadow: 0 0 15px rgba($color-primary, 0.3);
   transition: box-shadow 0.3s;
 }
 
 .navbar-name {
   font-size: 17px;
   font-weight: 800;
-  color: #f0f0f8;
+  color: $color-text-light;
+
   span {
-    color: #00f0ff;
+    color: $color-primary;
   }
 }
 
@@ -82,19 +79,19 @@
     border-radius: 8px;
     font-size: 14px;
     font-weight: 700;
-    color: #8a8aa0;
+    color: $color-text-muted;
     text-decoration: none;
     transition:
       color 0.2s,
       background 0.2s;
 
     &:hover {
-      color: #f0f0f8;
-      background: rgba(255, 255, 255, 0.07);
+      color: $color-text-light;
+      background: $bg-surface-hover;
     }
     &.active {
-      color: #00f0ff;
-      background: rgba(0, 240, 255, 0.06);
+      color: $color-primary;
+      background: rgba($color-primary, 0.06);
     }
   }
 }
@@ -111,26 +108,26 @@
   gap: 6px;
   padding: 5px 10px;
   border-radius: 8px;
-  background: rgba(255, 255, 255, 0.04);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: $bg-surface;
+  border: 1px solid $border-default;
   font-size: 11px;
   font-weight: 700;
-  color: #8a8aa0;
+  color: $color-text-muted;
   cursor: pointer;
   transition:
     border-color 0.2s,
     color 0.2s;
 
   &:hover {
-    border-color: rgba(0, 240, 255, 0.35);
-    color: #00f0ff;
+    border-color: $border-lit;
+    color: $color-primary;
   }
 }
 
 .btn-ghost {
   background: none;
   border: none;
-  color: #f0f0f8;
+  color: $color-text-light;
   font-size: 14px;
   font-weight: 700;
   padding: 6px 12px;
@@ -139,13 +136,13 @@
   transition: color 0.2s;
 
   &:hover {
-    color: #00f0ff;
+    color: $color-primary;
   }
 }
 
 .btn-primary {
-  background: #00f0ff;
-  color: #000;
+  background: $color-primary;
+  color: $bg-body;
   border: none;
   font-size: 14px;
   font-weight: 700;
@@ -157,7 +154,7 @@
     transform 0.25s;
 
   &:hover {
-    background: #fff;
+    background: $color-text-light;
     transform: translateY(-1px);
   }
 }
