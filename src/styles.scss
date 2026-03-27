@@ -1,9 +1,15 @@
 /* You can add global styles to this file, and also import other style files */
+@use 'app/common/styles/colors' as *;
+
 :root {
   --font-display: 'Inter', sans-serif;
   --font-mono: 'Space Mono', monospace;
 }
 
 body {
+  background: $bg-body;
+  color: $color-text-light;
   font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
 }
