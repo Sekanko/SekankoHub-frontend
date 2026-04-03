@@ -5,14 +5,32 @@ $color-secondary: #7000ff;
 // Text
 $color-text-light: #f0f0f8;
 $color-text-muted: #8a8aa0;
-$color-text-dim: #4a4a60;
+$color-text-dim: rgb(116, 128, 148);
 
 // Backgrounds
 $bg-body: #080810;
+$bg-body-secondary: rgba(25, 25, 27, 0.7);
 $bg-surface: rgba(255, 255, 255, 0.04);
 $bg-surface-hover: rgba(255, 255, 255, 0.07);
 $bg-overlay: rgba(8, 8, 16, 0.92);
 
 // Borders
 $border-default: rgba(255, 255, 255, 0.08);
+$border-bright: rgba(255, 255, 255, 0.12);
 $border-lit: rgba(0, 240, 255, 0.35);
+
+// Tech colors
+$tech-java: #f89820;
+$tech-spring: #6db33f;
+$tech-postgres: #4893ca;
+$tech-linux: #fcc624;
+$tech-docker: #2496ed;
+$tech-python: #4584b6;
+$tech-html: #e34c26;
+$tech-css: #264de4;
+$tech-js: #f7df1e;
+
+// Font sizes
+$fs-article: 16px;
+$fs-md: 14px;
+$fs-sm: 12px;

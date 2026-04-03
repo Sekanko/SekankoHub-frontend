@@ -5,5 +5,20 @@
     "DEVLOG": "Devlog",
     "LOGIN": "Zaloguj",
     "REGISTER": "Zarejestruj"
+  },
+
+  "HOME": {
+    "HERO_TITLE": "Witaj w",
+    "HERO_DESC": "Osobisty hub łączący pasję do inżynierii oprogramowania. Przeglądaj moje projekty i graj w autorskie produkcje.",
+    "HERO_BTN_PROJECTS": "Odkryj projekty"
+  },
+
+  "BENTO": {
+    "ROLE": "Aspiring Software Engineer",
+    "DESC": "Student 3. roku. Skupiam się na Javie i Springu, bo tam czuję się najlepiej. Staram się pisać kod uniwersalny i odporny na zmiany, zamiast sztywnych rozwiązań. Frontend traktuję jako uzupełnienie — pozwala mi zobaczyć realne efekty pracy.",
+    "STATUS": "SYSTEM STATUS",
+    "ONLINE": "SYSTEM ONLINE",
+    "CORE": "/// CORE_SPECIALIZATION",
+    "TOOLS": "/// SECONDARY_&_TOOLS"
   }
 }

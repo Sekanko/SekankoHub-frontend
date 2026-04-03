@@ -1,1 +1,100 @@
-<p>home works!</p>
+<div class="home">
+  <section class="hero">
+    <h1 class="hero-title">
+      {{ 'HOME.HERO_TITLE' | translate }}
+      <span class="hero-title-accent">SekankoHub</span>
+    </h1>
+    <p class="hero-desc">{{ 'HOME.HERO_DESC' | translate }}</p>
+    <div class="hero-cta">
+      <button class="hero-btn hero-btn-primary">
+        {{ 'HOME.HERO_BTN_PROJECTS' | translate }}
+      </button>
+    </div>
+  </section>
+
+  <section class="bento">
+    <div class="bento-container">
+      <!-- BIO CARD -->
+      <div class="bento-card bento-bio">
+        <div class="bio-terminal">
+          <span class="bio-terminal-prompt">sekanko&#64;hub:~</span>
+          <span>$ whoami</span>
+        </div>
+        <h2 class="bio-name">Oskar Tarka</h2>
+        <p class="bio-role">{{ 'BENTO.ROLE' | translate }}</p>
+        <p class="bio-desc">{{ 'BENTO.DESC' | translate }}</p>
+      </div>
+
+      <!-- STATUS CARD -->
+      <div class="bento-card bento-status">
+        <app-section-label>{{ 'BENTO.STATUS' | translate }}</app-section-label>
+        <div class="status-badge">
+          <span class="status-dot"></span>
+          <div>
+            <div class="status-title">{{ 'BENTO.ONLINE' | translate }}</div>
+            <div class="status-time">{{ time() }}</div>
+          </div>
+        </div>
+        <div class="status-socials">
+          <a class="social-link" href="mailto:oskar@example.com">
+            <span>Email</span>
+            <svg
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path
+                d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+              />
+              <polyline points="22,6 12,13 2,6" />
+            </svg>
+          </a>
+          <a class="social-link" href="#">
+            <span>GitHub</span>
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.942.359.31.678.921.678 1.856 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"
+              />
+            </svg>
+          </a>
+
+          <a class="social-link" href="#">
+            <span>Discord</span>
+
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M18.59 5.88a14.87 14.87 0 0 0-3.69-1.14.05.05 0 0 0-.06.03c-.16.29-.34.66-.46.96a13.72 13.72 0 0 0-4.16 0 9.53 9.53 0 0 0-.47-.96.06.06 0 0 0-.06-.03 14.83 14.83 0 0 0-3.69 1.14.05.05 0 0 0-.03.02C3.6 9.38 2.96 12.77 3.26 16.12a.06.06 0 0 0 .02.04 14.97 14.97 0 0 0 4.51 2.28.06.06 0 0 0 .06-.02c.35-.48.66-.98.92-1.51a.06.06 0 0 0-.03-.08 9.86 9.86 0 0 1-1.41-.67.06.06 0 0 1-.01-.1c.09-.07.19-.14.28-.22a.06.06 0 0 1 .06-.01c2.96 1.35 6.16 1.35 9.09 0a.06.06 0 0 1 .06.01c.09.08.18.15.28.22a.06.06 0 0 1-.01.1c-.45.26-.92.49-1.41.67a.06.06 0 0 0-.03.08c.27.53.58 1.03.92 1.51a.06.06 0 0 0 .06.02 14.93 14.93 0 0 0 4.52-2.28.06.06 0 0 0 .02-.04c.37-3.83-.62-7.19-2.62-10.22a.05.05 0 0 0-.03-.02zM8.68 14.18c-.9 0-1.63-.82-1.63-1.83s.72-1.83 1.63-1.83c.91 0 1.64.83 1.63 1.83 0 1.01-.72 1.83-1.63 1.83zm6.03 0c-.9 0-1.63-.82-1.63-1.83s.72-1.83 1.63-1.83c.91 0 1.64.83 1.63 1.83 0 1.01-.71 1.83-1.63 1.83z"
+              />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- STACK CARD -->
+      <div class="bento-card bento-stack">
+        <div>
+          <app-section-label>{{ 'BENTO.CORE' | translate }}</app-section-label>
+          <div class="stack-pills">
+            <span class="pill" data-tech="java">JAVA</span>
+            <span class="pill" data-tech="spring">SPRING</span>
+            <span class="pill" data-tech="postgres">POSTGRES</span>
+          </div>
+        </div>
+        <div>
+          <app-section-label>{{ 'BENTO.TOOLS' | translate }}</app-section-label>
+          <div class="stack-pills">
+            <span class="pill" data-tech="linux">LINUX</span>
+            <span class="pill" data-tech="docker">DOCKER</span>
+            <span class="pill" data-tech="python">PYTHON</span>
+            <span class="pill" data-tech="html">HTML</span>
+            <span class="pill" data-tech="css">CSS</span>
+            <span class="pill" data-tech="js">JS</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

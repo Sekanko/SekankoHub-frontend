@@ -5,5 +5,19 @@
     "DEVLOG": "Devlog",
     "LOGIN": "Login",
     "REGISTER": "Sign Up"
+  },
+  "HOME": {
+    "HERO_TITLE": "Welcome to",
+    "HERO_SUBTITLE": "My projects and experiments.",
+    "HERO_DESC": "A personal hub combining software engineering and gamedev. Browse my projects and play custom browser games.",
+    "HERO_BTN_PROJECTS": "Explore projects"
+  },
+  "BENTO": {
+    "ROLE": "Aspiring Software Engineer",
+    "DESC": "3rd year student. I focus on Java and Spring — that's where I feel most confident. I try to write universal, change-resistant code instead of rigid solutions. I treat frontend as a complement — it lets me see the real effects of my work.",
+    "STATUS": "SYSTEM STATUS",
+    "ONLINE": "SYSTEM ONLINE",
+    "CORE": "/// CORE_SPECIALIZATION",
+    "TOOLS": "/// SECONDARY_&_TOOLS"
   }
 }
