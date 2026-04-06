@@ -20,5 +20,8 @@
     "ONLINE": "SYSTEM ONLINE",
     "CORE": "/// CORE_SPECIALIZATION",
     "TOOLS": "/// SECONDARY_&_TOOLS"
+  },
+  "PROJECTS": {
+    "TITLE": "/// Zbiór projektów"
   }
 }

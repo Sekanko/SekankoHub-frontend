@@ -1,6 +1,8 @@
-import { Component, signal, OnInit, OnDestroy } from '@angular/core';
+import { Component, signal, OnInit, OnDestroy, inject } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
 import { SectionLabel } from '../../common/components/section-label/section-label';
+import { ProjectService } from '../../common/services/project-service';
+import { Project } from '../../common/models/project';
 
 @Component({
   selector: 'app-home',
@@ -9,12 +11,16 @@ import { SectionLabel } from '../../common/components/section-label/section-labe
   styleUrl: './home.scss',
 })
 export class Home implements OnInit, OnDestroy {
+  private projectService = inject(ProjectService);
+  projects = signal<Project[]>([]);
+
   time = signal('--:--:--');
   private interval: ReturnType<typeof setInterval> | null = null;
 
   ngOnInit() {
     this.updateTime();
     this.interval = setInterval(() => this.updateTime(), 1000);
+    this.loadProjects();
   }
 
   ngOnDestroy() {
@@ -28,5 +34,12 @@ export class Home implements OnInit, OnDestroy {
         hour12: false,
       }) + ' PL',
     );
+  }
+
+  private loadProjects() {
+    this.projectService.getAll().subscribe({
+      next: (data) => this.projects.set(data),
+      error: (err) => console.error('Błąd pobierania projektów:', err),
+    });
   }
 }
