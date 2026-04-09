@@ -1,0 +1,8 @@
+<button
+  class="app-btn"
+  [class.app-btn-ghost]="variant() === 'ghost'"
+  [class.app-btn-primary]="variant() === 'primary'"
+  [class.app-btn-lg]="size() === 'lg'"
+>
+  <ng-content />
+</button>

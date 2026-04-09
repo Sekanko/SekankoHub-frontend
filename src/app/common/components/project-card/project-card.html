@@ -1,0 +1,31 @@
+<div class="project-card">
+  <div class="project-card-header">
+    <span class="project-card-type">{{ project().type }}</span>
+    <div class="project-card-actions">
+      @if (project().githubUrl) {
+        <a class="project-card-btn" [href]="project().githubUrl" target="_blank" rel="noopener noreferrer">
+          <app-icon name="github" [size]="16" />
+        </a>
+      }
+      @if (project().liveUrl) {
+        <a
+          class="project-card-btn project-card-btn-live"
+          [href]="project().liveUrl"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <app-icon name="external-link" [size]="16" [strokeWidth]="2" />
+        </a>
+      }
+    </div>
+  </div>
+
+  <h3 class="project-card-title">{{ project().title }}</h3>
+  <p class="project-card-desc">{{ getDescription() }}</p>
+
+  <div class="project-card-stack">
+    @for (tech of project().stack; track tech) {
+      <app-tech-pill [tech]="tech" />
+    }
+  </div>
+</div>

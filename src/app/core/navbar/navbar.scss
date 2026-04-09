@@ -124,37 +124,3 @@
   }
 }
 
-.btn-ghost {
-  background: none;
-  border: none;
-  color: $color-text-light;
-  font-size: 14px;
-  font-weight: 700;
-  padding: 6px 12px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: color 0.2s;
-
-  &:hover {
-    color: $color-primary;
-  }
-}
-
-.btn-primary {
-  background: $color-primary;
-  color: $bg-body;
-  border: none;
-  font-size: 14px;
-  font-weight: 700;
-  padding: 7px 18px;
-  border-radius: 8px;
-  cursor: pointer;
-  transition:
-    background 0.25s,
-    transform 0.25s;
-
-  &:hover {
-    background: $color-text-light;
-    transform: translateY(-1px);
-  }
-}

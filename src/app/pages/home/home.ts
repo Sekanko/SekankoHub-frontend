@@ -1,12 +1,16 @@
 import { Component, signal, OnInit, OnDestroy, inject } from '@angular/core';
 import { TranslateModule } from '@ngx-translate/core';
+import { Button } from '../../common/components/button/button';
+import { Icon } from '../../common/components/icon/icon';
+import { ProjectCard } from '../../common/components/project-card/project-card';
 import { SectionLabel } from '../../common/components/section-label/section-label';
+import { TechPill } from '../../common/components/tech-pill/tech-pill';
 import { ProjectService } from '../../common/services/project-service';
 import { Project } from '../../common/models/project';
 
 @Component({
   selector: 'app-home',
-  imports: [TranslateModule, SectionLabel],
+  imports: [TranslateModule, SectionLabel, Button, ProjectCard, TechPill, Icon],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })

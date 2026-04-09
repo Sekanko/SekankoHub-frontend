@@ -1,0 +1,65 @@
+@use '../../../common/styles/colors' as *;
+
+.tech-pill {
+  display: inline-block;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-family: 'Space Mono', monospace;
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  cursor: default;
+  transition:
+    transform 0.2s,
+    filter 0.2s;
+
+  &:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.4);
+  }
+
+  &[data-tech='java'] {
+    color: $tech-java;
+    background: rgba($tech-java, 0.1);
+    border: 1px solid rgba($tech-java, 0.2);
+  }
+  &[data-tech='spring'] {
+    color: $tech-spring;
+    background: rgba($tech-spring, 0.1);
+    border: 1px solid rgba($tech-spring, 0.2);
+  }
+  &[data-tech='postgres'] {
+    color: $tech-postgres;
+    background: rgba($tech-postgres, 0.1);
+    border: 1px solid rgba($tech-postgres, 0.2);
+  }
+  &[data-tech='linux'] {
+    color: $tech-linux;
+    background: rgba($tech-linux, 0.1);
+    border: 1px solid rgba($tech-linux, 0.2);
+  }
+  &[data-tech='docker'] {
+    color: $tech-docker;
+    background: rgba($tech-docker, 0.1);
+    border: 1px solid rgba($tech-docker, 0.2);
+  }
+  &[data-tech='python'] {
+    color: $tech-python;
+    background: rgba($tech-python, 0.1);
+    border: 1px solid rgba($tech-python, 0.2);
+  }
+  &[data-tech='html'] {
+    color: $tech-html;
+    background: rgba($tech-html, 0.1);
+    border: 1px solid rgba($tech-html, 0.2);
+  }
+  &[data-tech='css'] {
+    color: $tech-css;
+    background: rgba($tech-css, 0.1);
+    border: 1px solid rgba($tech-css, 0.2);
+  }
+  &[data-tech='js'] {
+    color: $tech-js;
+    background: rgba($tech-js, 0.1);
+    border: 1px solid rgba($tech-js, 0.2);
+  }
+}
